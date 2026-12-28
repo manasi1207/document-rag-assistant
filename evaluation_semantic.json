@@ -1,0 +1,39 @@
+{
+  "backend": "semantic",
+  "labeled_questions": 6,
+  "recall_at_3": 1.0,
+  "expected_answer_match": 1.0,
+  "unsupported_abstention_rate": 1.0,
+  "cases": [
+    {
+      "question": "How many library books may students borrow?",
+      "answer": "Students may borrow up to four books for 14 days. [1]",
+      "abstained": false
+    },
+    {
+      "question": "When do scholarship applications close?",
+      "answer": "Applications close on 15 September. [1]",
+      "abstained": false
+    },
+    {
+      "question": "How long must an internship last?",
+      "answer": "An internship must last at least six weeks. [1]",
+      "abstained": false
+    },
+    {
+      "question": "Who should damaged lab equipment be reported to?",
+      "answer": "Report damaged equipment to the lab supervisor. [1]",
+      "abstained": false
+    },
+    {
+      "question": "What is the capital of Canada?",
+      "answer": "I couldn't find sufficient evidence in the uploaded documents.",
+      "abstained": true
+    },
+    {
+      "question": "What is the price of a train ticket?",
+      "answer": "I couldn't find sufficient evidence in the uploaded documents.",
+      "abstained": true
+    }
+  ]
+}
